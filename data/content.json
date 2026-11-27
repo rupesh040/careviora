@@ -1,0 +1,644 @@
+{
+  "NexOilGas": {
+    "sections": {
+      "Header": {
+        "variants": {
+          "NexOilGasHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "CareViora - Together for a Better Tomorrow",
+            "links": [
+              {
+                "name": "Home",
+                "href": "#home",
+                "active": true
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us",
+                "active": false
+              },
+              {
+                "name": "Our Causes",
+                "href": "#focus-areas",
+                "active": false
+              },
+              {
+                "name": "Our Events",
+                "href": "#gallery",
+                "active": false
+              },
+              {
+                "name": "Our Volunteers",
+                "href": "#volunteers",
+                "active": false
+              }
+            ],
+            "button": "Contact Us",
+            "buttonHref": "#contact-us"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "NexOilGasBanner1": {
+            "eyebrow": "Join Us to",
+            "headingPart1": "Create a Brighter",
+            "headingPart2": "Tomorrow",
+            "headingHighlight": "for All",
+            "description": "CareViora is a non-profit organization working for education, health, and the overall well-being of underprivileged communities.",
+            "buttonText": "Contact Us",
+            "buttonHref": "#contact-us",
+            "image": "/hero.webp",
+            "imageAlt": "Smiling child representing CareViora community impact"
+          }
+        }
+      },
+      "FocusAreas": {
+        "variants": {
+          "NexOilGasFocusAreas1": {
+            "badgeText": "What We Do",
+            "headingPart1": "Our Key",
+            "headingHighlight": "Focus Areas",
+            "items": [
+              {
+                "icon": "GraduationCap",
+                "tone": "green",
+                "title": "Education",
+                "description": "Quality learning opportunities for underprivileged children."
+              },
+              {
+                "icon": "HeartPulse",
+                "tone": "orange",
+                "title": "Healthcare",
+                "description": "Access to basic healthcare and wellness support."
+              },
+              {
+                "icon": "Users",
+                "tone": "green",
+                "title": "Community Development",
+                "description": "Empowering communities for a sustainable future."
+              },
+              {
+                "icon": "Sprout",
+                "tone": "orange",
+                "title": "Environment",
+                "description": "Creating cleaner, greener and healthier surroundings."
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexOilGasAbout1": {
+            "badgeText": "About Our NGO",
+            "headingLine1": "Working Together for a",
+            "headingLine2Prefix": "More",
+            "headingHighlight": "Caring Society",
+            "description": "CareViora is a non-profit organization dedicated to creating equal opportunities and a better quality of life for underprivileged communities through education, healthcare, and social support.",
+            "primaryImage": "/about-1.webp",
+            "primaryImageAlt": "Smiling child surrounded by community members supported by CareViora",
+            "secondaryImage": "/about-2.webp",
+            "secondaryImageAlt": "Smiling school students in uniform supported by CareViora education programs",
+            "stat": {
+              "value": "10+",
+              "line1": "Years of",
+              "line2": "Social Service"
+            },
+            "mission": {
+              "title": "Our Mission",
+              "description": "To uplift lives, empower individuals, and build stronger, healthier, and more inclusive communities.",
+              "image": "/hero.webp",
+              "imageAlt": "CareViora community outreach and learning support"
+            }
+          }
+        }
+      },
+      "ImpactStats": {
+        "variants": {
+          "NexOilGasImpact1": {
+            "headingLine1": "Our Impact",
+            "headingHighlight": "in Numbers",
+            "items": [
+              {
+                "icon": "Users",
+                "tone": "green",
+                "number": 5000,
+                "suffix": "+",
+                "label": "Lives Impacted"
+              },
+              {
+                "icon": "GraduationCap",
+                "tone": "green",
+                "number": 1200,
+                "suffix": "+",
+                "label": "Children Educated"
+              },
+              {
+                "icon": "HeartPulse",
+                "tone": "orange",
+                "number": 800,
+                "suffix": "+",
+                "label": "Health Checkups"
+              },
+              {
+                "icon": "Sprout",
+                "tone": "green",
+                "number": 50,
+                "suffix": "+",
+                "label": "Community Projects"
+              }
+            ]
+          }
+        }
+      },
+      "WhySupportUs": {
+        "variants": {
+          "NexOilGasWhySupport1": {
+            "headingPrefix": "Why",
+            "headingHighlight": "Support Us?",
+            "subtitle": "Your support helps us create lasting change in the lives of underprivileged communities.",
+            "image": "/why.webp",
+            "imageAlt": "Smiling children supported by CareViora community programs",
+            "items": [
+              {
+                "icon": "HandHeart",
+                "title": "Transparent & Trustworthy",
+                "description": "We ensure complete transparency in the use of your contributions."
+              },
+              {
+                "icon": "Users",
+                "title": "Real Social Impact",
+                "description": "Your support directly changes lives and builds stronger communities."
+              },
+              {
+                "icon": "Sprout",
+                "title": "Sustainable Initiatives",
+                "description": "We focus on long-term solutions for education, health and livelihoods."
+              },
+              {
+                "icon": "Handshake",
+                "title": "Community Driven",
+                "description": "We work closely with local communities to create lasting and meaningful change."
+              }
+            ]
+          }
+        }
+      },
+      "OurWork": {
+        "variants": {
+          "NexOilGasOurWork1": {
+            "headingPrefix": "Our",
+            "headingHighlight": "Work",
+            "subtitle": "We take meaningful actions to uplift lives, create opportunities, and build stronger, healthier communities.",
+            "items": [
+              {
+                "image": "/work-1.webp",
+                "imageAlt": "Smiling schoolgirl writing in a notebook during a CareViora education program",
+                "icon": "GraduationCap",
+                "tone": "green",
+                "title": "Education Support",
+                "description": "Providing quality education and learning resources to underprivileged children."
+              },
+              {
+                "image": "/work-2.webp",
+                "imageAlt": "Doctor consulting warmly with an elderly woman at a CareViora health camp",
+                "icon": "HeartPulse",
+                "tone": "orange",
+                "title": "Healthcare Services",
+                "description": "Improving community health through medical camps, check-ups and essential care."
+              },
+              {
+                "image": "/work-3.webp",
+                "imageAlt": "Smiling child holding a nutritious meal provided through CareViora food support",
+                "icon": "Utensils",
+                "tone": "green",
+                "title": "Food & Nutrition",
+                "description": "Ensuring nutritious meals for children and support for needy families."
+              },
+              {
+                "image": "/work-4.webp",
+                "imageAlt": "Hands planting a young green sapling in soil for CareViora environment care",
+                "icon": "Leaf",
+                "tone": "green",
+                "title": "Environment Care",
+                "description": "Promoting a cleaner, greener and healthier environment through tree plantation and awareness."
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "NexOilGasGallery1": {
+            "badgeText": "Our Gallery",
+            "headingPrefix": "Moments from Our",
+            "headingHighlight": "Initiatives",
+            "subtitle": "A glimpse of our work, events, and community programs in action.",
+            "items": [
+              {
+                "image": "/gallery-1.webp",
+                "alt": "Smiling students in blue school uniforms at an outdoor CareViora classroom"
+              },
+              {
+                "image": "/gallery-2.webp",
+                "alt": "Doctor conducting a friendly health checkup for a young girl at a medical camp"
+              },
+              {
+                "image": "/gallery-5.webp",
+                "alt": "Women smiling while learning tailoring skills at a CareViora livelihood center"
+              },
+              {
+                "image": "/gallery-8.webp",
+                "alt": "Young boy carefully planting a green sapling during a plantation drive"
+              },
+              {
+                "image": "/gallery-4.webp",
+                "alt": "Volunteer serving nutritious meal boxes to senior community members"
+              },
+              {
+                "image": "/gallery-7.webp",
+                "alt": "Cheerful schoolchildren raising their hands together in celebration"
+              },
+              {
+                "image": "/gallery-3.webp",
+                "alt": "Volunteers collecting plastic waste during a neighborhood park cleanup drive"
+              },
+              {
+                "image": "/gallery-6.webp",
+                "alt": "Smiling girls sitting together at a CareViora community gathering"
+              }
+            ]
+          }
+        }
+      },
+      "SupportMission": {
+        "variants": {
+          "NexOilGasSupportMission1": {
+            "eyebrow": "Support Our Mission",
+            "headingLine1": "Help Us Create a",
+            "headingLine2": "Better Tomorrow",
+            "headingLine3Prefix": "for",
+            "headingHighlightLine1": "Underprivileged",
+            "headingHighlightLine2": "Lives",
+            "description": "Your small contribution can provide education, healthcare, and a brighter future for those in need.",
+            "image": "/mission.webp",
+            "imageAlt": "Three smiling children embracing outdoors supported by CareViora",
+            "pillars": [
+              {
+                "icon": "GraduationCap",
+                "label": "Education"
+              },
+              {
+                "icon": "HeartPulse",
+                "label": "Healthcare"
+              },
+              {
+                "icon": "Users",
+                "label": "Community Support"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "NexOilGasTestimonials1": {
+            "badgeText": "Testimonials",
+            "headingPrefix": "What Our",
+            "headingHighlight": "Supporters Say",
+            "subtitle": "Hear from our volunteers, donors, and community members about the impact of our work and the change we are creating together.",
+            "items": [
+              {
+                "name": "Priya Sharma",
+                "role": "Volunteer",
+                "quote": "I'm truly inspired by the work this organization is doing. Their education and healthcare programs are creating real opportunities for underprivileged communities. It feels great to be a part of such a meaningful mission.",
+                "rating": 5,
+                "image": "/gallery-3.webp",
+                "imageAlt": "Priya Sharma, CareViora Volunteer"
+              },
+              {
+                "name": "Rohan Verma",
+                "role": "Monthly Donor",
+                "quote": "Seeing how transparently every contribution reaches children's classrooms and local health camps gives me complete confidence. CareViora turns small acts of kindness into lasting community change.",
+                "rating": 5,
+                "image": "/gallery-4.webp",
+                "imageAlt": "Rohan Verma, CareViora Monthly Donor"
+              },
+              {
+                "name": "Meera Patel",
+                "role": "Community Member",
+                "quote": "The skill development workshops and regular nutrition drives have brought real hope and dignity to families in our neighborhood. We are grateful to grow alongside such a caring team.",
+                "rating": 5,
+                "image": "/gallery-5.webp",
+                "imageAlt": "Meera Patel, CareViora Community Member"
+              }
+            ]
+          }
+        }
+      },
+      "Volunteers": {
+        "variants": {
+          "NexOilGasVolunteers1": {
+            "badgeText": "Our Volunteers",
+            "headingPrefix": "Meet Our Dedicated",
+            "headingHighlight": "Volunteers",
+            "subtitle": "Meet the passionate individuals who selflessly give their time and skills to support our mission and create a positive impact in communities.",
+            "items": [
+              {
+                "name": "Rahul Verma",
+                "role": "Community Volunteer",
+                "image": "/team3.webp",
+                "imageAlt": "Rahul Verma, Community Volunteer at CareViora",
+                "social": [
+                  {
+                    "name": "Facebook",
+                    "icon": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "name": "Instagram",
+                    "icon": "instagram",
+                    "href": "https://www.instagram.com/"
+                  },
+                  {
+                    "name": "LinkedIn",
+                    "icon": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  },
+                  {
+                    "name": "YouTube",
+                    "icon": "youtube",
+                    "href": "https://www.youtube.com/"
+                  }
+                ]
+              },
+              {
+                "name": "Priya Singh",
+                "role": "Education Volunteer",
+                "image": "/team1.webp",
+                "imageAlt": "Priya Singh, Education Volunteer at CareViora",
+                "social": [
+                  {
+                    "name": "Facebook",
+                    "icon": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "name": "Instagram",
+                    "icon": "instagram",
+                    "href": "https://www.instagram.com/"
+                  },
+                  {
+                    "name": "LinkedIn",
+                    "icon": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  },
+                  {
+                    "name": "YouTube",
+                    "icon": "youtube",
+                    "href": "https://www.youtube.com/"
+                  }
+                ]
+              },
+              {
+                "name": "Amit Sharma",
+                "role": "Healthcare Volunteer",
+                "image": "/team2.webp",
+                "imageAlt": "Amit Sharma, Healthcare Volunteer at CareViora",
+                "social": [
+                  {
+                    "name": "Facebook",
+                    "icon": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "name": "Instagram",
+                    "icon": "instagram",
+                    "href": "https://www.instagram.com/"
+                  },
+                  {
+                    "name": "LinkedIn",
+                    "icon": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  },
+                  {
+                    "name": "YouTube",
+                    "icon": "youtube",
+                    "href": "https://www.youtube.com/"
+                  }
+                ]
+              },
+              {
+                "name": "Sneha Patel",
+                "role": "Event Volunteer",
+                "image": "/team4.webp",
+                "imageAlt": "Sneha Patel, Event Volunteer at CareViora",
+                "social": [
+                  {
+                    "name": "Facebook",
+                    "icon": "facebook",
+                    "href": "https://www.facebook.com/"
+                  },
+                  {
+                    "name": "Instagram",
+                    "icon": "instagram",
+                    "href": "https://www.instagram.com/"
+                  },
+                  {
+                    "name": "LinkedIn",
+                    "icon": "linkedin",
+                    "href": "https://www.linkedin.com/"
+                  },
+                  {
+                    "name": "YouTube",
+                    "icon": "youtube",
+                    "href": "https://www.youtube.com/"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexOilGasContact1": {
+            "badgeText": "Contact With Us",
+            "headingPrefix": "Get in Touch With Us",
+            "headingHighlight": "& Stay Updated",
+            "subtitleLine1": "Have a question, want to collaborate, or wish to support our cause?",
+            "subtitleLine2": "We'd love to hear from you.",
+            "image": "/contact.webp",
+            "imageAlt": "Two smiling children supported by CareViora",
+            "infoItems": [
+              {
+                "type": "address",
+                "tone": "green",
+                "title": "Our Address",
+                "lines": [
+                  {
+                    "text": "New York, NY 10001, USA"
+                  }
+                ]
+              },
+              {
+                "type": "email",
+                "tone": "orange",
+                "title": "Email Us",
+                "lines": [
+                  {
+                    "text": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              },
+              {
+                "type": "phone",
+                "tone": "green",
+                "title": "Call Us",
+                "lines": [
+                  {
+                    "text": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              }
+            ],
+            "form": {
+              "title": "Leave Us a Message",
+              "namePlaceholder": "Your Full Name*",
+              "emailPlaceholder": "Your Email Address*",
+              "subjectPlaceholder": "Subject*",
+              "messagePlaceholder": "Your Message*",
+              "submitText": "Send Message",
+              "successMessage": "Thank you for reaching out! Our team will get back to you shortly."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NexOilGasFooter1": {
+            "logo": "/footer-logo.webp",
+            "logoAlt": "CareViora - Together for a Better Tomorrow",
+            "description": "A non-profit organization dedicated to education, healthcare, livelihood, and community development, working towards a more inclusive and brighter society.",
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "LinkedIn",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              {
+                "name": "Home",
+                "href": "#home"
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Our Causes",
+                "href": "#focus-areas"
+              },
+              {
+                "name": "Our Events",
+                "href": "#gallery"
+              },
+              {
+                "name": "Our Volunteers",
+                "href": "#volunteers"
+              },
+              {
+                "name": "Contact Us",
+                "href": "#contact-us"
+              }
+            ],
+            "programsTitle": "Our Programs",
+            "programs": [
+              {
+                "icon": "GraduationCap",
+                "name": "Education Support",
+                "href": "#our-work"
+              },
+              {
+                "icon": "HeartPulse",
+                "name": "Healthcare Services",
+                "href": "#our-work"
+              },
+              {
+                "icon": "Users",
+                "name": "Skill Development",
+                "href": "#our-work"
+              },
+              {
+                "icon": "HandHeart",
+                "name": "Livelihood Support",
+                "href": "#mission"
+              },
+              {
+                "icon": "Users",
+                "name": "Community Welfare",
+                "href": "#about-us"
+              }
+            ],
+            "contactTitle": "Get In Touch",
+            "contactItems": [
+              {
+                "type": "address",
+                "label": "Address",
+                "lines": [
+                  
+                  {
+                    "text": "New York, NY 10001, USA"
+                  }
+                ]
+              },
+              {
+                "type": "phone",
+                "label": "Phone",
+                "lines": [
+                  {
+                    "text": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              },
+              {
+                "type": "email",
+                "label": "Email",
+                "lines": [
+                  {
+                    "text": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              }
+            ],
+            "copyrightPrefix": "© 2027",
+            "copyrightBrand": "CareViora.",
+            "copyrightSuffix": "All Rights Reserved. Powered by Lestow"
+          }
+        }
+      }
+    }
+  }
+}
