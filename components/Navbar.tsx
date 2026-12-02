@@ -109,10 +109,11 @@ function DesktopLinksView({
   return (
     <nav
       aria-label="Primary navigation"
-      className="hidden items-center gap-[clamp(18px,2.8vw,38px)] md:flex"
+      className="hidden items-center gap-[clamp(14px,2.2vw,34px)] md:flex"
     >
       {links.map((link, index) => {
         const active = resolveLinkActive(link, pathname, activeHash);
+        const isHash = link.href.startsWith("#") || link.href.startsWith("/#");
         const resolvedHref = link.href.startsWith("#")
           ? `/${link.href}`
           : link.href;
@@ -120,10 +121,11 @@ function DesktopLinksView({
           <Link
             key={link.href}
             href={resolvedHref}
+            scroll={!isHash}
             onClick={(event) => onAnchorClick(event, link.href)}
             aria-current={active ? "page" : undefined}
             style={stagger(index + 1)}
-            className={`nx-rise group relative whitespace-nowrap py-1.5 text-[length:clamp(15px,1.4vw,18px)] font-medium leading-none tracking-normal transition-[color,transform] duration-300 ease-out hover:-translate-y-px ${
+            className={`nx-rise group relative whitespace-nowrap py-1.5 text-[length:clamp(14px,1.35vw,17.5px)] font-medium leading-none tracking-normal transition-[color,transform] duration-300 ease-out hover:-translate-y-px ${
               active
                 ? "text-[#156129]"
                 : "text-[#18181b] hover:text-[#156129]"
@@ -141,14 +143,23 @@ function DesktopLinksView({
       })}
       <Link
         href={buttonHref.startsWith("#") ? `/${buttonHref}` : buttonHref}
+        scroll={!(buttonHref.startsWith("#") || buttonHref.startsWith("/#"))}
         onClick={(event) => onAnchorClick(event, buttonHref)}
         aria-current={buttonActive ? "page" : undefined}
         style={stagger(links.length + 1)}
-        className={`nx-rise relative -mx-2.5 whitespace-nowrap rounded-md px-2.5 py-1.5 text-[length:clamp(15px,1.4vw,18px)] font-medium leading-none tracking-normal transition-all duration-300 ease-out hover:-translate-y-px hover:bg-[#156129]/[0.06] hover:text-[#156129] active:scale-[0.98] ${
-          buttonActive ? "bg-[#156129]/[0.08] text-[#156129]" : "text-[#18181b]"
+        className={`nx-rise group relative whitespace-nowrap py-1.5 text-[length:clamp(14px,1.35vw,17.5px)] font-medium leading-none tracking-normal transition-[color,transform] duration-300 ease-out hover:-translate-y-px ${
+          buttonActive
+            ? "text-[#156129]"
+            : "text-[#18181b] hover:text-[#156129]"
         }`}
       >
-        {button}
+        <span>{button}</span>
+        <span
+          aria-hidden="true"
+          className={`pointer-events-none absolute bottom-0 left-0 h-[2px] w-full origin-left rounded-full bg-[#156129] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+            buttonActive ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+          }`}
+        />
       </Link>
     </nav>
   );
@@ -219,6 +230,7 @@ function MobileLinks({
       {links.map((link, index) => {
         const active = resolveLinkActive(link, pathname, activeHash);
         const motion = itemMotion(index);
+        const isHash = link.href.startsWith("#") || link.href.startsWith("/#");
         const resolvedHref = link.href.startsWith("#")
           ? `/${link.href}`
           : link.href;
@@ -226,6 +238,7 @@ function MobileLinks({
           <div key={link.href} className={motion.className} style={motion.style}>
             <Link
               href={resolvedHref}
+              scroll={!isHash}
               onClick={(event) => onAnchorClick(event, link.href)}
               aria-current={active ? "page" : undefined}
               className={`block rounded-md px-2 py-2.5 text-[15px] font-medium tracking-normal transition-colors duration-200 ${
@@ -245,12 +258,13 @@ function MobileLinks({
       >
         <Link
           href={buttonHref.startsWith("#") ? `/${buttonHref}` : buttonHref}
+          scroll={!(buttonHref.startsWith("#") || buttonHref.startsWith("/#"))}
           onClick={(event) => onAnchorClick(event, buttonHref)}
           aria-current={buttonActive ? "page" : undefined}
           className={`mt-1 block rounded-md px-2 py-2.5 text-[15px] font-medium tracking-normal transition-colors duration-200 ${
             buttonActive
-              ? "bg-[#156129]/[0.08] text-[#156129]"
-              : "text-[#18181b] hover:bg-[#156129]/[0.06] hover:text-[#156129]"
+              ? "bg-[#156129]/[0.06] text-[#156129]"
+              : "text-[#18181b] hover:bg-zinc-50 hover:text-[#156129]"
           }`}
         >
           {button}
@@ -263,6 +277,7 @@ function MobileLinks({
 export default function Navbar() {
   const headerRef = useRef<HTMLElement>(null);
   const scrollFrameRef = useRef<number>(0);
+  const isProgrammaticScrollRef = useRef(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeHash, setActiveHash] = useState("home");
@@ -298,17 +313,22 @@ export default function Navbar() {
       return true;
     }
 
+    isProgrammaticScrollRef.current = true;
     const duration = Math.min(850, Math.max(480, Math.abs(delta) * 0.25));
     const startTime = performance.now();
 
     const step = (now: number) => {
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      window.scrollTo(0, startY + delta * easeInOutCubic(progress));
+      window.scrollTo({
+        top: startY + delta * easeInOutCubic(progress),
+        behavior: "instant" as ScrollBehavior,
+      });
       if (progress < 1) {
         scrollFrameRef.current = requestAnimationFrame(step);
       } else {
         scrollFrameRef.current = 0;
+        isProgrammaticScrollRef.current = false;
       }
     };
 
@@ -344,7 +364,11 @@ export default function Navbar() {
       const scrollY = window.scrollY;
       setIsScrolled(scrollY > 12);
 
-      const offset = (headerRef.current?.offsetHeight ?? 76) + 48;
+      if (isProgrammaticScrollRef.current) {
+        return;
+      }
+
+      const offset = (headerRef.current?.offsetHeight ?? 76) + 120;
       let currentId = trackedIds[0] ?? "home";
       let bestTop = -Infinity;
 
@@ -361,7 +385,7 @@ export default function Navbar() {
       }
 
       const nearBottom =
-        window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40;
+        window.innerHeight + scrollY >= document.documentElement.scrollHeight - 120;
       if (nearBottom && trackedIds.length > 0) {
         currentId = trackedIds[trackedIds.length - 1];
       }
@@ -416,6 +440,7 @@ export default function Navbar() {
       >
         <Link
           href="/#home"
+          scroll={false}
           onClick={(event) => handleAnchorClick(event, "#home")}
           style={stagger(0)}
           className="nx-rise flex shrink-0 origin-left items-center transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.02]"

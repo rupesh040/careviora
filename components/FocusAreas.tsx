@@ -76,7 +76,7 @@ export default function FocusAreas() {
       aria-labelledby="focus-areas-heading"
       className="w-full scroll-mt-20 bg-[#F9FAFB]"
     >
-      <div className="mx-auto max-w-[1280px] px-6 py-18 sm:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1280px] px-6 py-10 sm:px-10 sm:py-14 md:py-18 lg:px-12">
         <div className="flex flex-col items-center text-center">
           <div
             className={`inline-flex items-center gap-1.5 rounded-full bg-[#E6F4EA] px-4 py-1.5 text-[13px] font-semibold tracking-[-0.01em] text-[#114B22] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${

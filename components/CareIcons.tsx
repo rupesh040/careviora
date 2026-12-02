@@ -152,7 +152,7 @@ export function CareIcon({
           />
           <path
             d="M10.2 22.2C13 18.3 16.8 14.8 21.4 12.3"
-            stroke="#E7F4E8"
+            stroke={pulseStroke}
             strokeWidth="1.9"
             strokeLinecap="round"
           />

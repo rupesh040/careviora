@@ -284,7 +284,7 @@ export default function HeroBanner() {
           />
         </div>
 
-        <div className="hb-content relative z-10 mx-auto flex w-full max-w-[1280px] items-center px-6 py-18 sm:px-10 lg:px-12">
+        <div className="hb-content relative z-10 mx-auto flex w-full max-w-[1280px] items-center px-6 py-10 sm:px-10 sm:py-14 md:py-18 lg:px-12">
           <div ref={contentRef} className="max-w-[520px] will-change-transform md:max-w-none">
             <span
               className="hb-bar hb-rule mb-3.5 block h-[3.5px] w-10 rounded-full bg-[#F47B1B]"

@@ -113,7 +113,7 @@ export default function ImpactStats() {
       aria-labelledby="impact-stats-heading"
       className={`${inter.className} w-full scroll-mt-20 border-y border-[#E2ECE2] bg-[#EFF5EF]`}
     >
-      <div className="mx-auto max-w-[1280px] px-6 py-18 sm:px-8">
+      <div className="mx-auto max-w-[1280px] px-6 py-10 sm:px-8 sm:py-14 md:py-18">
         <div className="flex flex-col items-center gap-8 lg:flex-row lg:items-center lg:gap-0">
           <div className="shrink-0 text-center lg:pr-10 lg:text-left xl:pr-14">
             <h2

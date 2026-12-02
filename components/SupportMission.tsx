@@ -401,7 +401,7 @@ export default function SupportMission() {
           </g>
         </svg>
 
-        <div className="relative z-20 mx-auto flex w-full max-w-[1280px] justify-end px-6 pb-18 pt-14 sm:px-10 sm:pt-16 md:flex-1 md:items-center md:py-18 lg:px-8 lg:pb-[88px] lg:pt-6">
+        <div className="relative z-20 mx-auto flex w-full max-w-[1280px] justify-end px-6 pb-10 pt-8 sm:px-10 sm:pb-14 sm:pt-12 md:flex-1 md:items-center md:py-18 lg:px-8 lg:pb-[88px] lg:pt-6">
           <div className="w-full text-center md:w-[44%] lg:w-[39%]">
             <div className="flex items-center justify-center gap-3 xl:gap-[21px]">
               <span

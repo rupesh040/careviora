@@ -13,17 +13,17 @@
                 "active": true
               },
               {
-                "name": "About Us",
-                "href": "#about-us",
-                "active": false
-              },
-              {
                 "name": "Our Causes",
                 "href": "#focus-areas",
                 "active": false
               },
               {
-                "name": "Our Events",
+                "name": "About Us",
+                "href": "#about-us",
+                "active": false
+              },
+              {
+                "name": "Gallery",
                 "href": "#gallery",
                 "active": false
               },
@@ -220,7 +220,7 @@
                 "image": "/work-4.webp",
                 "imageAlt": "Hands planting a young green sapling in soil for CareViora environment care",
                 "icon": "Leaf",
-                "tone": "green",
+                "tone": "orange",
                 "title": "Environment Care",
                 "description": "Promoting a cleaner, greener and healthier environment through tree plantation and awareness."
               }
@@ -552,15 +552,15 @@
                 "href": "#home"
               },
               {
-                "name": "About Us",
-                "href": "#about-us"
-              },
-              {
                 "name": "Our Causes",
                 "href": "#focus-areas"
               },
               {
-                "name": "Our Events",
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Gallery",
                 "href": "#gallery"
               },
               {
@@ -633,7 +633,7 @@
                 ]
               }
             ],
-            "copyrightPrefix": "© 2027",
+            "copyrightPrefix": "© 2026",
             "copyrightBrand": "CareViora.",
             "copyrightSuffix": "All Rights Reserved. Powered by Lestow"
           }

@@ -171,7 +171,7 @@ export default function FooterSection() {
         className="footer-glow pointer-events-none absolute -left-24 -top-24 h-[360px] w-[520px] rounded-full bg-[#0F6B30]/30 blur-3xl"
       />
 
-      <div className="relative mx-auto max-w-[1280px] px-6 py-18 pb-8 sm:px-10 lg:px-12">
+      <div className="relative mx-auto max-w-[1280px] px-6 py-12 pb-8 sm:px-10 md:py-18 md:pb-8 lg:px-12">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-[minmax(0,27fr)_minmax(0,19fr)_minmax(0,28fr)_minmax(0,26fr)] lg:gap-0">
           <div className={`relative lg:pr-8 ${revealClass(isVisible)}`}>
             <Link

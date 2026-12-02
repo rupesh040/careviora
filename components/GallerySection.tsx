@@ -392,7 +392,7 @@ export default function GallerySection() {
         className="gallery-breathe pointer-events-none absolute left-0 right-0 top-16 mx-auto h-56 w-[min(640px,90%)] rounded-full bg-[#DDEFE0] opacity-60 blur-3xl"
       />
 
-      <div className="relative mx-auto max-w-[1280px] px-6 py-18 pb-24 sm:px-10 sm:pb-28 lg:px-12 lg:pb-32">
+      <div className="relative mx-auto max-w-[1280px] px-6 py-10 pb-16 sm:px-10 sm:py-14 sm:pb-24 md:py-18 lg:px-12 lg:pb-32">
         <div className="flex flex-col items-center text-center">
           <div
             className={`${headingFont.className} relative inline-flex items-center gap-2.5 overflow-hidden rounded-full bg-[#E3F1E5] px-5 py-2.5 text-[16px] font-bold tracking-[-0.01em] text-[#145B2C] transition-all duration-700 ${EASE} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:px-6 sm:py-3 sm:text-[18px] ${

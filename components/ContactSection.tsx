@@ -268,7 +268,7 @@ export default function ContactSection() {
     >
       <style>{CONTACT_CSS}</style>
 
-      <div className="mx-auto max-w-[1280px] px-5 py-18 sm:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1280px] px-5 py-10 sm:px-10 sm:py-14 md:py-18 lg:px-12">
         <div className="flex flex-col items-center text-center">
           <div
             className={`${headingFont.className} relative inline-flex items-center gap-2.5 overflow-hidden rounded-full bg-[#E3F1E5] px-5 py-2 text-[16px] font-bold tracking-[-0.01em] text-[#145B2C] sm:px-7 sm:py-2.5 sm:text-[19px] lg:text-[20px] ${revealClass(

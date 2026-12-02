@@ -115,8 +115,8 @@ export default function AboutSection() {
       aria-labelledby="about-ngo-heading"
       className="w-full scroll-mt-20 bg-white"
     >
-      <div className="mx-auto max-w-[1280px] px-6 py-18 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 items-start gap-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10 xl:grid-cols-[530px_minmax(0,1fr)]">
+      <div className="mx-auto max-w-[1280px] px-6 py-10 sm:px-8 sm:py-14 md:py-18 lg:px-10">
+        <div className="grid grid-cols-1 items-start gap-8 sm:gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10 xl:grid-cols-[530px_minmax(0,1fr)]">
           <div className="mx-auto w-full max-w-[530px] lg:mx-0">
             <div className="relative aspect-[640/680] w-full [container-type:inline-size]">
               <svg

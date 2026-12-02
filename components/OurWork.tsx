@@ -101,7 +101,7 @@ export default function OurWork() {
       aria-labelledby="our-work-heading"
       className={`${bodyFont.className} w-full scroll-mt-20 bg-white`}
     >
-      <div className="mx-auto max-w-[1280px] px-6 py-18 sm:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1280px] px-6 py-10 sm:px-10 sm:py-14 md:py-18 lg:px-12">
         <div className="flex flex-col items-center text-center">
           <div
             className={`flex items-center justify-center gap-3 transition-all duration-700 ${easing} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
